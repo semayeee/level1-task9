@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int saniye;
+    cout << "Saniye daxil edin: ";
+    cin >> saniye;
+
+    int saat = saniye / 3600;              
+    int qalan_saniye = saniye % 3600;      
+    int deqiqe = qalan_saniye / 60;        
+    int qalan = qalan_saniye % 60;        
+
+    cout << "Saat: " << saat << endl;
+    cout << "Deqiqe: " << deqiqe << endl;
+    cout << "Saniye: " << qalan << endl;
+
+    return 0;
+}
